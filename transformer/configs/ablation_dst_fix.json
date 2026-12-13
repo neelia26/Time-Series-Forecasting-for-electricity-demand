@@ -1,0 +1,49 @@
+{
+  "data": {
+    "csv": "../electricity_processed_data/hourly_demand.csv",
+    "column": "total_load_kwh",
+    "dst_fix": true,
+    "use_calendar": false,
+    "input_hours": 512,
+    "horizon": 96,
+    "decoder_known_hours": 48,
+    "train_end": "2013-12-31 23:00:00",
+    "validation_end": "2014-06-30 23:00:00",
+    "train_stride": 1,
+    "eval_stride": 96,
+    "seasonal_lag": 168
+  },
+  "transformer": {
+    "d_model": 64,
+    "n_heads": 4,
+    "n_encoder_layers": 2,
+    "n_decoder_layers": 2,
+    "d_ff": 128,
+    "dropout": 0.1,
+    "norm_first": false
+  },
+  "patchtst": {
+    "patch_len": 16,
+    "stride": 8,
+    "d_model": 128,
+    "n_heads": 16,
+    "n_layers": 3,
+    "d_ff": 256,
+    "dropout": 0.2
+  },
+  "training": {
+    "batch_size": 32,
+    "learning_rate": 0.0005,
+    "weight_decay": 0.01,
+    "max_epochs": 50,
+    "patience": 8,
+    "lr_patience": 4,
+    "lr_factor": 0.5,
+    "min_lr": 1e-05,
+    "grad_clip": 1.0,
+    "mixed_precision": true
+  },
+  "seeds": [
+    42
+  ]
+}

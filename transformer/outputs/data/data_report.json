@@ -1,0 +1,52 @@
+{
+  "hours": 26304,
+  "start": "2012-01-01 00:00:00",
+  "end": "2014-12-31 23:00:00",
+  "dst_fix": true,
+  "min_kwh": 75382.32,
+  "max_kwh": 445878.78,
+  "scaler": {
+    "mean": 205781.26095491336,
+    "std": 80839.69476108848,
+    "fitted_on": "training period"
+  },
+  "train": {
+    "windows": 16937,
+    "first_target": "2012-01-22 08:00:00",
+    "last_target": "2013-12-28 00:00:00"
+  },
+  "validation": {
+    "windows": 45,
+    "first_target": "2014-01-01 00:00:00",
+    "last_target": "2014-06-26 00:00:00",
+    "seasonal_naive": {
+      "MAE_kWh": 10215.837481481482,
+      "RMSE_kWh": 19424.511406094374,
+      "MAPE_%": 4.787425349858542
+    }
+  },
+  "test": {
+    "windows": 46,
+    "first_target": "2014-07-01 00:00:00",
+    "last_target": "2014-12-28 00:00:00",
+    "seasonal_naive": {
+      "MAE_kWh": 12554.001684103263,
+      "RMSE_kWh": 19517.814940687505,
+      "MAPE_%": 5.451571326597677
+    }
+  },
+  "team_repository_check": {
+    "train": {
+      "same_windows": true,
+      "same_targets_before_dst_fix": true
+    },
+    "validation": {
+      "same_windows": true,
+      "same_targets_before_dst_fix": true
+    },
+    "test": {
+      "same_windows": true,
+      "same_targets_before_dst_fix": true
+    }
+  }
+}
