@@ -31,6 +31,15 @@
     "d_ff": 256,
     "dropout": 0.2
   },
+  "lstnet": {
+    "hid_cnn": 100,
+    "hid_rnn": 100,
+    "hid_skip": 5,
+    "cnn_kernel": 6,
+    "skip": 24,
+    "highway_window": 24,
+    "dropout": 0.2
+  },
   "training": {
     "batch_size": 32,
     "learning_rate": 0.0005,
