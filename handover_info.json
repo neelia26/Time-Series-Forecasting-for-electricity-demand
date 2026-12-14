@@ -1,0 +1,37 @@
+{
+  "split_config": {
+    "train": [
+      0,
+      18412
+    ],
+    "valid": [
+      18412,
+      21043
+    ],
+    "test": [
+      21043,
+      26304
+    ]
+  },
+  "n_train_rows": 18412,
+  "n_valid_end_row": 21043,
+  "first_test_start_row": 20531,
+  "few_shot_windows": 890,
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "runtime_info": {
+    "run_started_utc": "2026-12-12T05:47:52.365519+00:00",
+    "seed": 42,
+    "device": "cuda",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "python_version": "3.13.18",
+    "packages": {
+      "granite-tsfm": "0.3.12",
+      "numpy": "2.4.6",
+      "pandas": "3.1.2",
+      "torch": "2.11.0",
+      "transformers": "5.24.1",
+      "scikit-learn": "1.6.1"
+    }
+  }
+}
