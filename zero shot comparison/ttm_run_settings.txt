@@ -1,0 +1,25 @@
+Evaluation: new shared-dataset zero-shot evaluation of pre-trained TinyTimeMixer
+Dataset path: /content/drive/MyDrive/TTM Zero Shot Comparison/hourly_demand.csv
+Cross-check dataset: /content/drive/MyDrive/TTM Zero Shot Comparison/system_load_hourly.csv
+Window metadata: /content/drive/MyDrive/TTM Zero Shot Comparison/window_metadata.csv
+Evaluation target-start dates: 2014-07-01 00:00:00 through 2014-12-28 00:00:00
+Number of test windows: 46
+Rows exported: 4416
+Input length: 512 hourly readings
+Forecast length: 96 hourly readings
+Window stride: 96 hours (metadata-defined; exact supplied order)
+Target series: total_load_kwh (313-client shared system aggregate; not reconstructed from original 321 TTM channels)
+Target units: kWh
+Preprocessing: granite-tsfm TimeSeriesPreprocessor, standard scaling; mean=205781.574209, std=80850.5316266
+Scaler fit period: 2012-01-01 00:00:00 through 2013-12-31 23:00:00 (shared training period only)
+Checkpoint identifier: same local checkpoint files from the original notebook were reused
+Checkpoint config path: /content/drive/MyDrive/TTM Zero Shot Comparison/config.json
+Checkpoint weights path: /content/drive/MyDrive/TTM Zero Shot Comparison/model.safetensors
+Checkpoint SHA256 (config): 11341784b640d9177c37ec4c9401c4cfaf6c4de52ecee1350d6281d3fad06d73
+Checkpoint SHA256 (weights): 105777859c941765e4f5f3de2d577a95ce40c2d3a6e8b7ac7721c356751d93c5
+Inference: model.eval(), torch.no_grad(); all parameters frozen; no fine-tuning or weight updates
+Seasonal naive: same hour 168 hours earlier
+MAPE: exclude actual values where abs(actual) <= 1e-8, matching team evaluation code
+Metric aggregation: all 46 windows x all 96 forecast hours
+Device: cpu
+Runtime: 2026-12-14T08:08:36.955886+00:00
