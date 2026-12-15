@@ -1,0 +1,3 @@
+model,MAE_kWh,RMSE_kWh,MAPE_%
+Seasonal naive,"12,605.79","19,615.53",5.49
+patchtst,"10,691.18 ± 285.75","16,197.34 ± 287.13",5.20 ± 0.26

@@ -1,0 +1,23 @@
+{
+  "model": "patchtst",
+  "seed": 44,
+  "MAE_kWh": 10549.995030417598,
+  "RMSE_kWh": 15875.16907057939,
+  "MAPE_%": 5.103511507428942,
+  "val_MAE_kWh": 8202.424851727523,
+  "MAE_improvement_vs_naive_%": 16.30835302929938,
+  "best_epoch": 7,
+  "epochs_run": 15,
+  "params": 1194336,
+  "train_seconds": 105.55304930000011,
+  "peak_train_memory_MB": 71.48388671875,
+  "model_file_MB": 4.567688941955566,
+  "inference_seconds": 0.00304790000018329,
+  "peak_inference_memory_MB": 35.8916015625,
+  "peak_process_RAM_MB": 1093.7734375,
+  "inference_ms_per_window": 0.06625869565615848,
+  "MAE_h1-24": 8367.134698063219,
+  "MAE_h25-48": 11694.363000412477,
+  "MAE_h49-72": 10221.071108617212,
+  "MAE_h73-96": 11917.411314577488
+}

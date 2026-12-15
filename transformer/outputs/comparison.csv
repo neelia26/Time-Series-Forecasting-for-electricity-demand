@@ -1,0 +1,7 @@
+model,seeds,MAE_kWh,RMSE_kWh,MAPE_%,MAE_improvement_vs_naive_%,params,model_file_MB,train_seconds,inference_ms_per_window,peak_train_memory_MB,peak_inference_memory_MB,peak_process_RAM_MB,best_epoch
+Seasonal naive,-,"12,605.79","19,615.53",5.49,-,-,-,-,-,-,-,-,-
+Transformer (load only),3,"10,721.22 ± 332.45","16,234.10 ± 686.54",5.15 ± 0.14,14.95 ± 2.64,"168,001.00",1.16,247.82 ± 62.98,0.27 ± 0.08,151.91 ± 1.15,49.81,"1,102.36",7.67 ± 3.79
+PatchTST (load only),3,"10,691.18 ± 285.75","16,197.34 ± 287.13",5.20 ± 0.26,15.19 ± 2.27,"1,194,336.00",4.57,106.39 ± 12.90,0.08 ± 0.01,71.48,35.89,"1,071.39 ± 28.21",7.00 ± 2.00
+Transformer + calendar features,1,"13,674.39","20,473.38",6.12,-8.48,"169,025.00",1.17,158.67,0.21,155.03,51.54,"1,124.16",2.00
+"Seasonal naive, DST-fixed data",-,"12,554.00","19,517.81",5.45,-,-,-,-,-,-,-,-,-
+"Transformer, DST-fixed data",1,"10,673.29","16,335.86",5.10,14.98,"168,001.00",1.16,219.25,0.24,153.24,49.81,"1,103.78",6.00
