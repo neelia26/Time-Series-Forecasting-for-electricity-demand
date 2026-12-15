@@ -1,0 +1,25 @@
+device cuda | train 16937 | val 45 | test 46 windows
+seasonal naive (test): {'MAE_kWh': 12554.0, 'RMSE_kWh': 19517.81, 'MAPE_%': 5.45}
+
+== transformer, seed 42 ==
+  epoch   1  train 0.4046  val 0.1252  lr 5.0e-04  16.1s
+  epoch   2  train 0.1848  val 0.1200  lr 5.0e-04  15.5s
+  epoch   3  train 0.1646  val 0.1364  lr 5.0e-04  15.5s
+  epoch   4  train 0.1555  val 0.1124  lr 5.0e-04  15.4s
+  epoch   5  train 0.1474  val 0.1072  lr 5.0e-04  15.7s
+  epoch   6  train 0.1424  val 0.1021  lr 5.0e-04  15.7s
+  epoch   7  train 0.1379  val 0.1023  lr 5.0e-04  15.5s
+  epoch   8  train 0.1341  val 0.1072  lr 5.0e-04  15.7s
+  epoch   9  train 0.1312  val 0.1032  lr 5.0e-04  15.6s
+  epoch  10  train 0.1272  val 0.1085  lr 5.0e-04  15.4s
+  epoch  11  train 0.1244  val 0.1135  lr 2.5e-04  15.5s
+  epoch  12  train 0.1192  val 0.1104  lr 2.5e-04  15.1s
+  epoch  13  train 0.1169  val 0.1082  lr 2.5e-04  15.4s
+  epoch  14  train 0.1148  val 0.1118  lr 2.5e-04  15.1s
+{'model': 'transformer', 'seed': 42, 'MAE_kWh': 10673.292, 'RMSE_kWh': 16335.857, 'MAPE_%': 5.101, 'val_MAE_kWh': 8256.754, 'MAE_improvement_vs_naive_%': 14.981, 'best_epoch': 6, 'epochs_run': 14, 'params': 168001, 'train_seconds': 219.246, 'peak_train_memory_MB': 153.244, 'model_file_MB': 1.162, 'inference_seconds': 0.011, 'peak_inference_memory_MB': 49.809, 'peak_process_RAM_MB': 1103.777, 'inference_ms_per_window': 0.241, 'MAE_h1-24': 9683.864, 'MAE_h25-48': 11668.406, 'MAE_h49-72': 10043.381, 'MAE_h73-96': 11297.517}
+
+         model          MAE_kWh         RMSE_kWh      MAPE_%
+Seasonal naive        12,554.00        19,517.81        5.45
+   transformer 10,673.29 ± 0.00 16,335.86 ± 0.00 5.10 ± 0.00
+
+Saved to outputs\ablation_dst_fix

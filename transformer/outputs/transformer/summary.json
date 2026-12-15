@@ -1,0 +1,109 @@
+{
+  "model": "transformer",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "dst_fix": false,
+  "config": {
+    "data": {
+      "csv": "data/raw/hourly_demand.csv",
+      "column": "total_load_kwh",
+      "dst_fix": false,
+      "use_calendar": false,
+      "input_hours": 512,
+      "horizon": 96,
+      "decoder_known_hours": 48,
+      "train_end": "2013-12-31 23:00:00",
+      "validation_end": "2014-06-30 23:00:00",
+      "train_stride": 1,
+      "eval_stride": 96,
+      "seasonal_lag": 168
+    },
+    "transformer": {
+      "d_model": 64,
+      "n_heads": 4,
+      "n_encoder_layers": 2,
+      "n_decoder_layers": 2,
+      "d_ff": 128,
+      "dropout": 0.1,
+      "norm_first": false
+    },
+    "patchtst": {
+      "patch_len": 16,
+      "stride": 8,
+      "d_model": 128,
+      "n_heads": 16,
+      "n_layers": 3,
+      "d_ff": 256,
+      "dropout": 0.2
+    },
+    "training": {
+      "batch_size": 32,
+      "learning_rate": 0.0005,
+      "weight_decay": 0.01,
+      "max_epochs": 50,
+      "patience": 8,
+      "lr_patience": 4,
+      "lr_factor": 0.5,
+      "min_lr": 1e-05,
+      "grad_clip": 1.0,
+      "mixed_precision": true
+    },
+    "seeds": [
+      42,
+      43,
+      44
+    ]
+  },
+  "seasonal_naive_test": {
+    "MAE_kWh": 12605.792109827898,
+    "RMSE_kWh": 19615.531950890276,
+    "MAPE_%": 5.487267074538494
+  },
+  "mean": {
+    "MAE_kWh": 10721.216375218895,
+    "RMSE_kWh": 16234.09697892637,
+    "MAPE_%": 5.154159218098239,
+    "val_MAE_kWh": 8239.14954440297,
+    "MAE_improvement_vs_naive_%": 14.950077854605608,
+    "best_epoch": 7.666666666666667,
+    "epochs_run": 15.666666666666666,
+    "params": 168001.0,
+    "train_seconds": 247.82127243333335,
+    "peak_train_memory_MB": 151.91080729166666,
+    "model_file_MB": 1.1620893478393555,
+    "inference_seconds": 0.012318900000006275,
+    "peak_inference_memory_MB": 49.80859375,
+    "peak_process_RAM_MB": 1102.359375,
+    "inference_ms_per_window": 0.2678021739131799,
+    "MAE_h1-24": 9608.439992523106,
+    "MAE_h25-48": 11840.109323297967,
+    "MAE_h49-72": 10152.986244772013,
+    "MAE_h73-96": 11283.329940282505
+  },
+  "std": {
+    "MAE_kWh": 332.4473713126979,
+    "RMSE_kWh": 686.544197366641,
+    "MAPE_%": 0.14013155412960346,
+    "val_MAE_kWh": 307.41614666386755,
+    "MAE_improvement_vs_naive_%": 2.6372588760488194,
+    "best_epoch": 3.7859388972001824,
+    "epochs_run": 3.7859388972001824,
+    "params": 0.0,
+    "train_seconds": 62.97834123263372,
+    "peak_train_memory_MB": 1.1547005383792515,
+    "model_file_MB": 0.0,
+    "inference_seconds": 0.003845415357279477,
+    "peak_inference_memory_MB": 0.0,
+    "peak_process_RAM_MB": 0.0,
+    "inference_ms_per_window": 0.0835959860278147,
+    "MAE_h1-24": 389.0440627195777,
+    "MAE_h25-48": 792.4647165854951,
+    "MAE_h49-72": 363.2849883367776,
+    "MAE_h73-96": 264.3961226033126
+  }
+}

@@ -1,0 +1,64 @@
+device cuda | train 16937 | val 45 | test 46 windows
+seasonal naive (test): {'MAE_kWh': 12605.79, 'RMSE_kWh': 19615.53, 'MAPE_%': 5.49}
+
+== transformer, seed 42 ==
+  epoch   1  train 0.4037  val 0.1271  lr 5.0e-04  18.8s
+  epoch   2  train 0.1848  val 0.1211  lr 5.0e-04  16.7s
+  epoch   3  train 0.1649  val 0.1389  lr 5.0e-04  15.9s
+  epoch   4  train 0.1558  val 0.1103  lr 5.0e-04  16.0s
+  epoch   5  train 0.1476  val 0.1079  lr 5.0e-04  15.1s
+  epoch   6  train 0.1427  val 0.1010  lr 5.0e-04  15.2s
+  epoch   7  train 0.1386  val 0.1024  lr 5.0e-04  15.2s
+  epoch   8  train 0.1349  val 0.1086  lr 5.0e-04  15.1s
+  epoch   9  train 0.1323  val 0.1032  lr 5.0e-04  15.4s
+  epoch  10  train 0.1282  val 0.1094  lr 5.0e-04  16.3s
+  epoch  11  train 0.1253  val 0.1137  lr 2.5e-04  15.6s
+  epoch  12  train 0.1197  val 0.1099  lr 2.5e-04  16.5s
+  epoch  13  train 0.1176  val 0.1081  lr 2.5e-04  15.9s
+  epoch  14  train 0.1152  val 0.1101  lr 2.5e-04  15.8s
+{'model': 'transformer', 'seed': 42, 'MAE_kWh': 10456.923, 'RMSE_kWh': 16125.942, 'MAPE_%': 4.999, 'val_MAE_kWh': 8162.258, 'MAE_improvement_vs_naive_%': 17.047, 'best_epoch': 6, 'epochs_run': 14, 'params': 168001, 'train_seconds': 229.092, 'peak_train_memory_MB': 153.244, 'model_file_MB': 1.162, 'inference_seconds': 0.017, 'peak_inference_memory_MB': 49.809, 'peak_process_RAM_MB': 1102.359, 'inference_ms_per_window': 0.364, 'MAE_h1-24': 9404.273, 'MAE_h25-48': 11435.061, 'MAE_h49-72': 9778.614, 'MAE_h73-96': 11209.745}
+
+== transformer, seed 43 ==
+  epoch   1  train 0.4393  val 0.1281  lr 5.0e-04  15.3s
+  epoch   2  train 0.1934  val 0.1279  lr 5.0e-04  17.4s
+  epoch   3  train 0.1720  val 0.1209  lr 5.0e-04  15.1s
+  epoch   4  train 0.1617  val 0.1082  lr 5.0e-04  15.5s
+  epoch   5  train 0.1542  val 0.1061  lr 5.0e-04  14.7s
+  epoch   6  train 0.1482  val 0.1093  lr 5.0e-04  14.7s
+  epoch   7  train 0.1431  val 0.1108  lr 5.0e-04  14.8s
+  epoch   8  train 0.1391  val 0.1100  lr 5.0e-04  15.0s
+  epoch   9  train 0.1350  val 0.1086  lr 5.0e-04  15.2s
+  epoch  10  train 0.1313  val 0.1151  lr 2.5e-04  14.5s
+  epoch  11  train 0.1253  val 0.1173  lr 2.5e-04  14.3s
+  epoch  12  train 0.1233  val 0.1187  lr 2.5e-04  14.7s
+  epoch  13  train 0.1212  val 0.1104  lr 2.5e-04  15.1s
+{'model': 'transformer', 'seed': 43, 'MAE_kWh': 10612.255, 'RMSE_kWh': 15608.05, 'MAPE_%': 5.192, 'val_MAE_kWh': 8577.713, 'MAE_improvement_vs_naive_%': 15.814, 'best_epoch': 5, 'epochs_run': 13, 'params': 168001, 'train_seconds': 196.332, 'peak_train_memory_MB': 151.244, 'model_file_MB': 1.162, 'inference_seconds': 0.011, 'peak_inference_memory_MB': 49.809, 'peak_process_RAM_MB': 1102.359, 'inference_ms_per_window': 0.229, 'MAE_h1-24': 9363.98, 'MAE_h25-48': 11332.034, 'MAE_h49-72': 10176.281, 'MAE_h73-96': 11576.724}
+
+== transformer, seed 44 ==
+  epoch   1  train 0.3890  val 0.1516  lr 5.0e-04  15.9s
+  epoch   2  train 0.1846  val 0.1345  lr 5.0e-04  15.9s
+  epoch   3  train 0.1646  val 0.1128  lr 5.0e-04  15.2s
+  epoch   4  train 0.1549  val 0.1073  lr 5.0e-04  15.9s
+  epoch   5  train 0.1485  val 0.1032  lr 5.0e-04  15.4s
+  epoch   6  train 0.1429  val 0.1051  lr 5.0e-04  15.6s
+  epoch   7  train 0.1399  val 0.1103  lr 5.0e-04  16.4s
+  epoch   8  train 0.1366  val 0.1013  lr 5.0e-04  15.5s
+  epoch   9  train 0.1331  val 0.1041  lr 5.0e-04  16.5s
+  epoch  10  train 0.1298  val 0.1018  lr 5.0e-04  16.1s
+  epoch  11  train 0.1272  val 0.1025  lr 5.0e-04  15.6s
+  epoch  12  train 0.1233  val 0.0987  lr 5.0e-04  15.6s
+  epoch  13  train 0.1197  val 0.1005  lr 5.0e-04  16.3s
+  epoch  14  train 0.1168  val 0.1002  lr 5.0e-04  16.0s
+  epoch  15  train 0.1132  val 0.1021  lr 5.0e-04  16.0s
+  epoch  16  train 0.1102  val 0.1099  lr 5.0e-04  16.0s
+  epoch  17  train 0.1076  val 0.1037  lr 2.5e-04  16.2s
+  epoch  18  train 0.1030  val 0.1066  lr 2.5e-04  16.2s
+  epoch  19  train 0.1013  val 0.1059  lr 2.5e-04  15.7s
+  epoch  20  train 0.1003  val 0.1046  lr 2.5e-04  16.1s
+{'model': 'transformer', 'seed': 44, 'MAE_kWh': 11094.471, 'RMSE_kWh': 16968.299, 'MAPE_%': 5.271, 'val_MAE_kWh': 7977.478, 'MAE_improvement_vs_naive_%': 11.989, 'best_epoch': 12, 'epochs_run': 20, 'params': 168001, 'train_seconds': 318.04, 'peak_train_memory_MB': 151.244, 'model_file_MB': 1.162, 'inference_seconds': 0.01, 'peak_inference_memory_MB': 49.809, 'peak_process_RAM_MB': 1102.359, 'inference_ms_per_window': 0.21, 'MAE_h1-24': 10057.067, 'MAE_h25-48': 12753.233, 'MAE_h49-72': 10504.063, 'MAE_h73-96': 11063.521}
+
+         model            MAE_kWh           RMSE_kWh      MAPE_%
+Seasonal naive          12,605.79          19,615.53        5.49
+   transformer 10,721.22 ± 332.45 16,234.10 ± 686.54 5.15 ± 0.14
+
+Saved to D:\Research Trends\transformer-forecasting\outputs\transformer

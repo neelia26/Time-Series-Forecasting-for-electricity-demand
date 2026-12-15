@@ -1,0 +1,3 @@
+model,MAE_kWh,RMSE_kWh,MAPE_%
+Seasonal naive,"12,554.00","19,517.81",5.45
+transformer,"10,673.29 ± 0.00","16,335.86 ± 0.00",5.10 ± 0.00

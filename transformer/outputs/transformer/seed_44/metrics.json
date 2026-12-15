@@ -1,0 +1,23 @@
+{
+  "model": "transformer",
+  "seed": 44,
+  "MAE_kWh": 11094.471054398056,
+  "RMSE_kWh": 16968.299456011016,
+  "MAPE_%": 5.271345380350591,
+  "val_MAE_kWh": 7977.4779816776445,
+  "MAE_improvement_vs_naive_%": 11.989100266468503,
+  "best_epoch": 12,
+  "epochs_run": 20,
+  "params": 168001,
+  "train_seconds": 318.03975349999996,
+  "peak_train_memory_MB": 151.244140625,
+  "model_file_MB": 1.1620893478393555,
+  "inference_seconds": 0.009678699999994933,
+  "peak_inference_memory_MB": 49.80859375,
+  "peak_process_RAM_MB": 1102.359375,
+  "inference_ms_per_window": 0.2104065217390203,
+  "MAE_h1-24": 10057.06663666447,
+  "MAE_h25-48": 12753.233409880228,
+  "MAE_h49-72": 10504.063149202257,
+  "MAE_h73-96": 11063.521021845272
+}
