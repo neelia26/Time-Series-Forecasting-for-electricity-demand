@@ -1,0 +1,75 @@
+device cuda | train 16937 | val 45 | test 46 windows
+seasonal naive (test): {'MAE_kWh': 12605.79, 'RMSE_kWh': 19615.53, 'MAPE_%': 5.49}
+
+== lstnet, seed 42 ==
+  epoch   1  train 0.2352  val 0.1068  lr 5.0e-04  12.9s
+  epoch   2  train 0.1428  val 0.0969  lr 5.0e-04  14.3s
+  epoch   3  train 0.1315  val 0.0947  lr 5.0e-04  10.9s
+  epoch   4  train 0.1270  val 0.0933  lr 5.0e-04  10.6s
+  epoch   5  train 0.1241  val 0.0909  lr 5.0e-04  11.4s
+  epoch   6  train 0.1221  val 0.0921  lr 5.0e-04  10.9s
+  epoch   7  train 0.1205  val 0.0888  lr 5.0e-04  10.3s
+  epoch   8  train 0.1193  val 0.0885  lr 5.0e-04  11.4s
+  epoch   9  train 0.1180  val 0.0934  lr 5.0e-04  11.0s
+  epoch  10  train 0.1171  val 0.0909  lr 5.0e-04  10.5s
+  epoch  11  train 0.1162  val 0.0875  lr 5.0e-04  10.4s
+  epoch  12  train 0.1146  val 0.0898  lr 5.0e-04  11.6s
+  epoch  13  train 0.1129  val 0.0938  lr 5.0e-04  10.2s
+  epoch  14  train 0.1112  val 0.1120  lr 5.0e-04  9.7s
+  epoch  15  train 0.1093  val 0.1012  lr 5.0e-04  12.2s
+  epoch  16  train 0.1075  val 0.1023  lr 2.5e-04  14.1s
+  epoch  17  train 0.1035  val 0.1023  lr 2.5e-04  11.4s
+  epoch  18  train 0.1028  val 0.1051  lr 2.5e-04  5.9s
+  epoch  19  train 0.1015  val 0.1079  lr 2.5e-04  4.3s
+{'model': 'lstnet', 'seed': 42, 'MAE_kWh': 9175.218, 'RMSE_kWh': 14382.101, 'MAPE_%': 4.36, 'val_MAE_kWh': 7073.228, 'MAE_improvement_vs_naive_%': 27.214, 'best_epoch': 11, 'epochs_run': 19, 'params': 86521, 'train_seconds': 210.693, 'peak_train_memory_MB': 126.885, 'model_file_MB': 0.333, 'inference_seconds': 0.007, 'peak_inference_memory_MB': 114.635, 'peak_process_RAM_MB': 1199.648, 'inference_ms_per_window': 0.15, 'MAE_h1-24': 6900.538, 'MAE_h25-48': 10065.825, 'MAE_h49-72': 9028.119, 'MAE_h73-96': 10706.388}
+
+== lstnet, seed 43 ==
+  epoch   1  train 0.2346  val 0.1073  lr 5.0e-04  4.7s
+  epoch   2  train 0.1431  val 0.0939  lr 5.0e-04  4.2s
+  epoch   3  train 0.1320  val 0.0926  lr 5.0e-04  4.2s
+  epoch   4  train 0.1272  val 0.0902  lr 5.0e-04  7.7s
+  epoch   5  train 0.1243  val 0.0898  lr 5.0e-04  5.3s
+  epoch   6  train 0.1225  val 0.0890  lr 5.0e-04  4.5s
+  epoch   7  train 0.1211  val 0.0875  lr 5.0e-04  4.4s
+  epoch   8  train 0.1200  val 0.0914  lr 5.0e-04  4.4s
+  epoch   9  train 0.1189  val 0.0929  lr 5.0e-04  4.3s
+  epoch  10  train 0.1180  val 0.0891  lr 5.0e-04  4.4s
+  epoch  11  train 0.1167  val 0.0868  lr 5.0e-04  4.6s
+  epoch  12  train 0.1157  val 0.0909  lr 5.0e-04  4.3s
+  epoch  13  train 0.1141  val 0.0908  lr 5.0e-04  4.3s
+  epoch  14  train 0.1120  val 0.0962  lr 5.0e-04  4.2s
+  epoch  15  train 0.1106  val 0.1021  lr 5.0e-04  4.3s
+  epoch  16  train 0.1087  val 0.0939  lr 2.5e-04  4.3s
+  epoch  17  train 0.1046  val 0.1065  lr 2.5e-04  4.7s
+  epoch  18  train 0.1031  val 0.1070  lr 2.5e-04  4.3s
+  epoch  19  train 0.1017  val 0.1123  lr 2.5e-04  4.3s
+{'model': 'lstnet', 'seed': 43, 'MAE_kWh': 9416.106, 'RMSE_kWh': 14669.736, 'MAPE_%': 4.496, 'val_MAE_kWh': 7021.269, 'MAE_improvement_vs_naive_%': 25.303, 'best_epoch': 11, 'epochs_run': 19, 'params': 86521, 'train_seconds': 87.308, 'peak_train_memory_MB': 126.885, 'model_file_MB': 0.333, 'inference_seconds': 0.007, 'peak_inference_memory_MB': 114.635, 'peak_process_RAM_MB': 1242.035, 'inference_ms_per_window': 0.149, 'MAE_h1-24': 6874.391, 'MAE_h25-48': 10160.743, 'MAE_h49-72': 9664.935, 'MAE_h73-96': 10964.355}
+
+== lstnet, seed 44 ==
+  epoch   1  train 0.2369  val 0.1020  lr 5.0e-04  4.4s
+  epoch   2  train 0.1439  val 0.0947  lr 5.0e-04  4.3s
+  epoch   3  train 0.1325  val 0.0924  lr 5.0e-04  4.4s
+  epoch   4  train 0.1275  val 0.0928  lr 5.0e-04  4.4s
+  epoch   5  train 0.1246  val 0.0924  lr 5.0e-04  6.9s
+  epoch   6  train 0.1228  val 0.0933  lr 5.0e-04  9.9s
+  epoch   7  train 0.1216  val 0.0879  lr 5.0e-04  9.7s
+  epoch   8  train 0.1204  val 0.0878  lr 5.0e-04  9.6s
+  epoch   9  train 0.1189  val 0.0951  lr 5.0e-04  10.1s
+  epoch  10  train 0.1179  val 0.0888  lr 5.0e-04  9.8s
+  epoch  11  train 0.1162  val 0.0870  lr 5.0e-04  7.5s
+  epoch  12  train 0.1136  val 0.0844  lr 5.0e-04  4.6s
+  epoch  13  train 0.1112  val 0.0896  lr 5.0e-04  4.4s
+  epoch  14  train 0.1088  val 0.0886  lr 5.0e-04  4.4s
+  epoch  15  train 0.1061  val 0.0903  lr 5.0e-04  5.2s
+  epoch  16  train 0.1036  val 0.0926  lr 5.0e-04  4.5s
+  epoch  17  train 0.1028  val 0.0947  lr 2.5e-04  4.6s
+  epoch  18  train 0.0984  val 0.0910  lr 2.5e-04  4.2s
+  epoch  19  train 0.0973  val 0.0944  lr 2.5e-04  4.3s
+  epoch  20  train 0.0961  val 0.0934  lr 2.5e-04  4.5s
+{'model': 'lstnet', 'seed': 44, 'MAE_kWh': 9580.245, 'RMSE_kWh': 14876.446, 'MAPE_%': 4.529, 'val_MAE_kWh': 6820.208, 'MAE_improvement_vs_naive_%': 24.001, 'best_epoch': 12, 'epochs_run': 20, 'params': 86521, 'train_seconds': 121.811, 'peak_train_memory_MB': 126.885, 'model_file_MB': 0.333, 'inference_seconds': 0.007, 'peak_inference_memory_MB': 114.635, 'peak_process_RAM_MB': 1257.082, 'inference_ms_per_window': 0.152, 'MAE_h1-24': 7110.096, 'MAE_h25-48': 10406.374, 'MAE_h49-72': 9608.319, 'MAE_h73-96': 11196.192}
+
+         model           MAE_kWh           RMSE_kWh      MAPE_%
+Seasonal naive         12,605.79          19,615.53        5.49
+        lstnet 9,390.52 ± 203.72 14,642.76 ± 248.27 4.46 ± 0.09
+
+Saved to D:\Research Trends\transformer-forecasting\outputs\lstnet

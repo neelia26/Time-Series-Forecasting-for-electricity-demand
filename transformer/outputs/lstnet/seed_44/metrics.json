@@ -1,0 +1,23 @@
+{
+  "model": "lstnet",
+  "seed": 44,
+  "MAE_kWh": 9580.245287726539,
+  "RMSE_kWh": 14876.446450459072,
+  "MAPE_%": 4.52880978003583,
+  "val_MAE_kWh": 6820.207840495249,
+  "MAE_improvement_vs_naive_%": 24.00124320424531,
+  "best_epoch": 12,
+  "epochs_run": 20,
+  "params": 86521,
+  "train_seconds": 121.81118150000111,
+  "peak_train_memory_MB": 126.884765625,
+  "model_file_MB": 0.33329010009765625,
+  "inference_seconds": 0.006976900000154274,
+  "peak_inference_memory_MB": 114.634765625,
+  "peak_process_RAM_MB": 1257.08203125,
+  "inference_ms_per_window": 0.15167173913378854,
+  "MAE_h1-24": 7110.096170693945,
+  "MAE_h25-48": 10406.373731801035,
+  "MAE_h49-72": 9608.319373282051,
+  "MAE_h73-96": 11196.191875129123
+}
