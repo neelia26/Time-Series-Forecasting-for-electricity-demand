@@ -1,0 +1,4 @@
+model,seed,MAE_kWh,naive_MAE_kWh,windows_better_than_naive,best_window,worst_window
+LSTNet (2018),43,"9,416","12,606",30 of 46,16 Dec (3.3 MWh),24 Dec (26.9 MWh)
+Transformer (2022),43,"10,612","12,606",21 of 46,08 Dec (4.7 MWh),24 Dec (27.1 MWh)
+PatchTST (2023),44,"10,550","12,606",31 of 46,08 Dec (3.5 MWh),24 Dec (26.9 MWh)

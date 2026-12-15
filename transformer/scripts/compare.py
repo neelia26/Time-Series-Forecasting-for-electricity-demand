@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parents[1]
 COLS = ["MAE_kWh", "RMSE_kWh", "MAPE_%", "MAE_improvement_vs_naive_%", "params", "model_file_MB",
         "train_seconds", "inference_ms_per_window", "peak_train_memory_MB", "peak_inference_memory_MB",
         "peak_process_RAM_MB", "best_epoch"]
-NAMES = {"transformer": "Transformer (load only)", "patchtst": "PatchTST (load only)",
+NAMES = {"lstnet": "LSTNet (load only)", "transformer": "Transformer (load only)", "patchtst": "PatchTST (load only)",
          "ablation_calendar": "Transformer + calendar features", "ablation_dst_fix": "Transformer, DST-fixed data"}
 
 
